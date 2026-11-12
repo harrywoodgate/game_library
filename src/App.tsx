@@ -1,11 +1,11 @@
+import Homepage from "./components/homepage/Homepage";
 
 function App() {
-
   return (
-    <div>
-      <h1 className="text-3xl">Game Library</h1>
+    <div className="w-screen min-h-svh">
+      <Homepage />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
