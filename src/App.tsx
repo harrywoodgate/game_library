@@ -3,7 +3,7 @@ function App() {
 
   return (
     <div>
-      <h1>Game Library</h1>
+      <h1 className="text-3xl">Game Library</h1>
     </div>
   )
 }
