@@ -1,7 +1,7 @@
 import App from "./App";
 import Login from "./components/login/Login";
 import Signup from "./components/signup/Signup";
-import Dashboard from "./components/dashboard/dashboard";
+import Dashboard from "./components/dashboard/Dashboard";
 
 const routes = [
   {
