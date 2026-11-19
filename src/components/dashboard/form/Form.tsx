@@ -1,15 +1,16 @@
 import useEditForm from "../../hooks/useEditForm";
-import useManageGames from "../../hooks/useManageGames";
+import type { game } from "../../../types/game";
 
 export default function Form({
   active,
   setActive,
+  addGame,
 }: {
   active: boolean;
   setActive: React.Dispatch<React.SetStateAction<boolean>>;
+  addGame: (e: React.SubmitEvent<HTMLFormElement>, game: game) => Promise<void>;
 }) {
   const { game, formDispatch } = useEditForm();
-  const { addGame } = useManageGames();
   const currentYear = new Date().getFullYear();
 
   return (
