@@ -1,6 +1,6 @@
 export type formDispatchAction =
   | { field: stringField; value: string }
-  | { field: numberField; value: number | null}
+  | { field: numberField; value: number | null }
   | { field: "platform"; value: "pc" | "xbox" | "playstation" | "switch" }
   | { field: "favourite"; value: boolean };
 

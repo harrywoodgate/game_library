@@ -1,4 +1,5 @@
-import useSubmitForm from "../../hooks/useSubmitForm";
+import useEditForm from "../../hooks/useEditForm";
+import useManageGames from "../../hooks/useManageGames";
 
 export default function Form({
   active,
@@ -7,7 +8,8 @@ export default function Form({
   active: boolean;
   setActive: React.Dispatch<React.SetStateAction<boolean>>;
 }) {
-  const { formDispatch } = useSubmitForm();
+  const { game, formDispatch } = useEditForm();
+  const { addGame } = useManageGames();
   const currentYear = new Date().getFullYear();
 
   return (
@@ -16,7 +18,13 @@ export default function Form({
         active ? "fixed inset-0 flex justify-center items-center" : "hidden"
       }
     >
-      <form className="border-1 bg-white border-black rounded-md p-4 flex flex-col gap-y-4">
+      <form
+        className="border-1 bg-white border-black rounded-md p-4 flex flex-col gap-y-4"
+        onSubmit={(e) => {
+          addGame(e, game);
+          setActive(false);
+        }}
+      >
         <div className="flex justify-between">
           <h1 className="text-lg font-semibold">Add new game</h1>
           <button

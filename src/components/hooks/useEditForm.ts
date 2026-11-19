@@ -2,7 +2,7 @@ import { useReducer } from "react";
 import type { game } from "../../types/game";
 import type { formDispatchAction } from "../../types/formDispatchAction";
 
-export default function useSubmitForm() {
+export default function useEditForm() {
   const [game, formDispatch] = useReducer(reducer, {
     title: null,
     status: null,
