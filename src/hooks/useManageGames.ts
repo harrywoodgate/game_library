@@ -1,7 +1,7 @@
-import type { game } from "../../types/game";
-import uploadGame from "../../utils/uploadGame";
+import type { game } from "../types/game";
+import uploadGame from "../utils/uploadGame";
 import { useState, useEffect } from "react";
-import { supabase } from "../../supabaseClient";
+import { supabase } from "../supabaseClient";
 
 export default function useManageGames() {
   const [gameHistory, setGameHistory] = useState<game[]>([]);

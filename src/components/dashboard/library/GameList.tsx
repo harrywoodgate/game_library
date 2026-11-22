@@ -1,4 +1,4 @@
-import useLibraryContext from "../../hooks/useLibraryContext";
+import useLibraryContext from "../../../hooks/useLibraryContext";
 
 export default function GameList() {
   const { gameHistory } = useLibraryContext();

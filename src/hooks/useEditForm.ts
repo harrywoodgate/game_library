@@ -1,6 +1,6 @@
 import { useReducer } from "react";
-import type { game } from "../../types/game";
-import type { formDispatchAction } from "../../types/formDispatchAction";
+import type { game } from "../types/game";
+import type { formDispatchAction } from "../types/formDispatchAction";
 
 export default function useEditForm() {
   const [game, formDispatch] = useReducer(reducer, {

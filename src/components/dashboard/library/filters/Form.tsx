@@ -1,16 +1,15 @@
-import useEditForm from "../../hooks/useEditForm";
-import type { game } from "../../../types/game";
+import useEditForm from "../../../../hooks/useEditForm";
+import useLibraryContext from "../../../../hooks/useLibraryContext";
 
 export default function Form({
   active,
   setActive,
-  addGame,
 }: {
   active: boolean;
   setActive: React.Dispatch<React.SetStateAction<boolean>>;
-  addGame: (e: React.SubmitEvent<HTMLFormElement>, game: game) => Promise<void>;
 }) {
   const { game, formDispatch } = useEditForm();
+  const { addGame } = useLibraryContext();
   const currentYear = new Date().getFullYear();
 
   return (

@@ -1,5 +1,5 @@
 import { use } from "react";
-import { LibraryContext } from "../../contexts/libraryContext";
+import { LibraryContext } from "../contexts/libraryContext";
 
 export default function useLibraryContext() {
   const context = use(LibraryContext);

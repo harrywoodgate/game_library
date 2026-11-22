@@ -1,7 +1,8 @@
-import useLibraryContext from "../../hooks/useLibraryContext";
+import Form from "./Form";
+import { useState } from "react";
 
 export default function Filters() {
-  const { setFormActive } = useLibraryContext();
+  const [formActive, setFormActive] = useState(false);
 
   return (
     <div className="flex justify-end">
@@ -11,6 +12,7 @@ export default function Filters() {
       >
         Add
       </button>
+      <Form active={formActive} setActive={setFormActive}/>
     </div>
   );
 }
