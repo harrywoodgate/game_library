@@ -31,6 +31,7 @@ export default function GameList() {
               active={dropDownActive}
               comments={game.comments}
               rating={game.rating}
+              datePlayed={`${game.played_day ? `${game.played_day}/` : ""}${game.played_month ? `${game.played_month}/` : ""}${game.played_year ? `${game.played_year}` : ""}`}
             />
           </div>
         );
