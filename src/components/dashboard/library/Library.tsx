@@ -1,5 +1,5 @@
 import Filters from "./filters/Filters";
-import GameList from "./GameList";
+import GameList from "./game_ list/GameList";
 import { LibraryContext } from "../../../contexts/libraryContext";
 import useManageGames from "../../../hooks/useManageGames";
 
