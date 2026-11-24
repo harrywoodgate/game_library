@@ -166,7 +166,7 @@ export default function Form({
                 });
                 formDispatch({
                   field: "played_month",
-                  value: new Date().getMonth(),
+                  value: (new Date().getMonth() + 1),
                 });
                 formDispatch({
                   field: "played_year",

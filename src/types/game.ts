@@ -1,4 +1,5 @@
 export type game = {
+  id?: string;
   title: string | null;
   status: string | null;
   platform: "pc" | "playstation" | "xbox" | "switch" | null;

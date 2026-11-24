@@ -3,14 +3,14 @@ import GameDropDown from "./GameDropDown";
 import { useState } from "react";
 
 export default function GameList() {
-  const { gameHistory } = useLibraryContext();
+  const { filteredGames } = useLibraryContext();
   const [dropDownActive, setDropDownActive] = useState(false);
 
   return (
-    <div className="flex flex-col min-h-svh">
-      {gameHistory.map((game) => {
+    <div className="flex flex-col gap-y-2 min-h-svh">
+      {filteredGames.map((game) => {
         return (
-          <div className="border-1 border-black p-3 rounded-md">
+          <div className="border-1 border-black p-3 rounded-md" key={game.id}>
             <div className="flex justify-between">
               <p className="text-lg font-semibold">{game.title}</p>
               <div className="flex gap-x-2 items-center">
