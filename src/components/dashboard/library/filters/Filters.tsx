@@ -33,7 +33,16 @@ export default function Filters() {
           }}
         >
           <span className="font-semibold">This Month</span>
-          <span className="text-xs">X</span>
+          <span
+            className={`text-xs cursor-pointer ${selected.includes("this month") ? "block" : "hidden"}`}
+            onClick={(e) => {
+              e.stopPropagation()
+              setFilters((prev) => prev.filter((filter) => filter !== "this month"));;
+              setSelected((prev) => prev.filter((filter) => filter !== "this month"));;
+            }}
+          >
+            X
+          </span>
         </button>
         <button className="border-1 border-black p-3 rounded-3xl flex items-center gap-x-1">
           <span className="font-semibold">This Year</span>
