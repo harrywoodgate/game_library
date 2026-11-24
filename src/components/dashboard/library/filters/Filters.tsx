@@ -5,13 +5,19 @@ import useLibraryContext from "../../../../hooks/useLibraryContext";
 export default function Filters() {
   const [formActive, setFormActive] = useState(false);
   const { setFilters } = useLibraryContext();
+  const [selected, setSelected] = useState<string[]>([]);
+  const selectedStyling = "bg-black text-white";
+  const unselectedStyling = "bg-white text-black";
 
   return (
     <div className="flex justify-between p-1 mb-2">
       <div className="flex gap-x-2">
         <button
-          className="border-1 border-black p-3 rounded-3xl flex items-center gap-x-1"
-          onClick={() => setFilters([])}
+          className={`border-1 border-black p-3 rounded-3xl flex items-center gap-x-1 ${selected.length === 0 ? selectedStyling : unselectedStyling}`}
+          onClick={() => {
+            setFilters([]);
+            setSelected([]);
+          }}
         >
           <span className="font-semibold">All</span>
         </button>
@@ -20,8 +26,11 @@ export default function Filters() {
           <span className="text-xs">X</span>
         </button>
         <button
-          className="border-1 border-black p-3 rounded-3xl flex items-center gap-x-1"
-          onClick={() => setFilters((prev) => [...prev, "this month"])}
+          className={`border-1 border-black p-3 rounded-3xl flex items-center gap-x-1 ${selected.includes("this month") ? selectedStyling : unselectedStyling}`}
+          onClick={() => {
+            setFilters((prev) => [...prev, "this month"]);
+            setSelected((prev) => [...prev, "this month"]);
+          }}
         >
           <span className="font-semibold">This Month</span>
           <span className="text-xs">X</span>
