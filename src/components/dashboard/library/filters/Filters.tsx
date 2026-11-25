@@ -8,7 +8,7 @@ export default function Filters() {
   const [dropDownActive, setDropDownActive] = useState(false);
 
   return (
-    <div className="flex flex-col gap-y-2 p-1 mb-2">
+    <div className="flex flex-col gap-y-4 p-1 mb-2">
       <div className="flex justify-between">
         <div className="flex gap-x-2">
           <TimeFilters />
