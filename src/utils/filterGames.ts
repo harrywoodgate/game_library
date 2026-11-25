@@ -1,6 +1,7 @@
 import type { game } from "../types/game";
 import thisMonth from "./filters/thisMonth";
 import thisWeek from "./filters/thisWeek";
+import thisYear from "./filters/thisYear";
 
 export default function filterGames(gameHistory: game[], filters: string[]) {
   let filteredHistory: Set<game> = new Set();
@@ -17,6 +18,10 @@ export default function filterGames(gameHistory: game[], filters: string[]) {
       }
       case "this month": {
         filteredHistory = thisMonth(filteredHistory, gameHistory);
+        break;
+      }
+      case "this year": {
+        filteredHistory = thisYear(filteredHistory, gameHistory);
         break;
       }
     }
