@@ -2,6 +2,7 @@ import Form from "./Form";
 import { useState } from "react";
 import TimeFilters from "./TimeFilters";
 import PlatformFilters from "./PlatformFilters";
+import StatusFilters from "./StatusFilters";
 
 export default function Filters() {
   const [formActive, setFormActive] = useState(false);
@@ -37,7 +38,10 @@ export default function Filters() {
         className={`grid transition-[grid-template-rows] duration-300 ease-in-out ${dropDownActive ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
       >
         <div className="overflow-hidden">
-          <PlatformFilters />
+          <div className="flex justify-between">
+            <StatusFilters />
+            <PlatformFilters />
+          </div>
         </div>
       </div>
     </div>
