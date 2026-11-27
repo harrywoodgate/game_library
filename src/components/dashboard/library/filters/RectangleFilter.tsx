@@ -10,7 +10,7 @@ export default function RectangleFilter({
   selected: string[];
   setSelected: React.Dispatch<React.SetStateAction<string[]>>;
   filterName: string;
-  image: ReactElement;
+  image?: ReactElement;
 }) {
   const { setFilters } = useLibraryContext();
   const selectedStyling = "bg-black text-white";
