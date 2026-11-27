@@ -26,6 +26,11 @@ export default function StatusFilters() {
         selected={selected}
         setSelected={setSelected}
       />
+      <RectangleFilter
+        filterName="All time favourite"
+        selected={selected}
+        setSelected={setSelected}
+      />
     </div>
   );
 }
