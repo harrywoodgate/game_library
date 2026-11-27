@@ -6,6 +6,11 @@ import pc from "./filters/pc";
 import playstation from "./filters/playstation";
 import xbox from "./filters/xbox";
 import isSwitch from "./filters/switch";
+import playing from "./filters/playing";
+import played from "./filters/played";
+import completed from "./filters/completed";
+import wishlist from "./filters/wishlist";
+import favourite from "./filters/favourite";
 
 export default function filterGames(gameHistory: game[], filters: string[]) {
   let filteredHistory: Set<game> = new Set();
@@ -42,6 +47,26 @@ export default function filterGames(gameHistory: game[], filters: string[]) {
       }
       case "Switch": {
         filteredHistory = isSwitch(filteredHistory, gameHistory);
+        break;
+      }
+      case "Playing": {
+        filteredHistory = playing(filteredHistory, gameHistory);
+        break;
+      }
+      case "Played": {
+        filteredHistory = played(filteredHistory, gameHistory);
+        break;
+      }
+      case "Completed": {
+        filteredHistory = completed(filteredHistory, gameHistory);
+        break;
+      }
+      case "Wishlist": {
+        filteredHistory = wishlist(filteredHistory, gameHistory);
+        break;
+      }
+      case "All time favourite": {
+        filteredHistory = favourite(filteredHistory, gameHistory);
         break;
       }
     }
