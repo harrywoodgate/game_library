@@ -7,27 +7,27 @@ export default function StatusFilters() {
   return (
     <div className="flex gap-x-2">
       <RectangleFilter
-        filterName="Playing"
+        filterName="playing"
         selected={selected}
         setSelected={setSelected}
       />
       <RectangleFilter
-        filterName="Played"
+        filterName="played"
         selected={selected}
         setSelected={setSelected}
       />
       <RectangleFilter
-        filterName="Completed"
+        filterName="completed"
         selected={selected}
         setSelected={setSelected}
       />
       <RectangleFilter
-        filterName="Wishlist"
+        filterName="wishlist"
         selected={selected}
         setSelected={setSelected}
       />
       <RectangleFilter
-        filterName="All time favourite"
+        filterName="all time favourite"
         selected={selected}
         setSelected={setSelected}
       />

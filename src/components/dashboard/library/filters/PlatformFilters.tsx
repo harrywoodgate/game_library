@@ -31,19 +31,19 @@ export default function PlatformFilters() {
             className="w-[20px]"
           />
         }
-        filterName="Playstation"
+        filterName="playstation"
         selected={selected}
         setSelected={setSelected}
       />
       <RectangleFilter
         image={<img src={xboxLogo} alt="Xbox_logo" className="w-[20px]" />}
-        filterName="Xbox"
+        filterName="xbox"
         selected={selected}
         setSelected={setSelected}
       />
       <RectangleFilter
         image={<img src={switchLogo} alt="Switch_logo" className="w-[20px]" />}
-        filterName="Switch"
+        filterName="switch"
         selected={selected}
         setSelected={setSelected}
       />

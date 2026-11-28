@@ -15,6 +15,8 @@ export default function RectangleFilter({
   const { setFilters } = useLibraryContext();
   const selectedStyling = "bg-black text-white";
   const unselectedStyling = "bg-white text-black";
+  const capitalisedFirstLetter = filterName.charAt(0).toUpperCase() + filterName.slice(1);
+  console.log(capitalisedFirstLetter)
 
   return (
     <>
@@ -26,7 +28,7 @@ export default function RectangleFilter({
         }}
       >
         {image && image}
-        <span className="font-semibold">{filterName}</span>
+        <span className="font-semibold">{capitalisedFirstLetter}</span>
         <span
           className={`text-xs cursor-pointer ${selected.includes(filterName) ? "block" : "hidden"}`}
           onClick={(e) => {

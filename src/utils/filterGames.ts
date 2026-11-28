@@ -37,35 +37,35 @@ export default function filterGames(gameHistory: game[], filters: string[]) {
         filteredHistory = pc(filteredHistory, gameHistory);
         break;
       }
-      case "Playstation": {
+      case "playstation": {
         filteredHistory = playstation(filteredHistory, gameHistory);
         break;
       }
-      case "Xbox": {
+      case "xbox": {
         filteredHistory = xbox(filteredHistory, gameHistory);
         break;
       }
-      case "Switch": {
+      case "switch": {
         filteredHistory = isSwitch(filteredHistory, gameHistory);
         break;
       }
-      case "Playing": {
+      case "playing": {
         filteredHistory = playing(filteredHistory, gameHistory);
         break;
       }
-      case "Played": {
+      case "played": {
         filteredHistory = played(filteredHistory, gameHistory);
         break;
       }
-      case "Completed": {
+      case "completed": {
         filteredHistory = completed(filteredHistory, gameHistory);
         break;
       }
-      case "Wishlist": {
+      case "wishlist": {
         filteredHistory = wishlist(filteredHistory, gameHistory);
         break;
       }
-      case "All time favourite": {
+      case "all time favourite": {
         filteredHistory = favourite(filteredHistory, gameHistory);
         break;
       }
