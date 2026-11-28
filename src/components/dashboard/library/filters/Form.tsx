@@ -11,7 +11,6 @@ export default function Form({
   const { game, formDispatch } = useEditForm();
   const { addGame } = useLibraryContext();
   const currentYear = new Date().getFullYear();
-
   return (
     <div
       className={
@@ -43,6 +42,7 @@ export default function Form({
             Title
           </label>
           <input
+            value={game.title ? game.title : ""}
             type="text"
             id="title"
             className="border-1 border-black rounded-md"
@@ -199,6 +199,7 @@ export default function Form({
             </button>
             <select
               id="month"
+              value={game.played_month ? game.played_month : ""}
               onChange={(e) => {
                 formDispatch({
                   field: "played_day",
@@ -226,6 +227,7 @@ export default function Form({
             </select>
             <select
               id="year"
+              value={game.played_year ? game.played_year : ""}
               onChange={(e) => {
                 formDispatch({
                   field: "played_day",
@@ -249,6 +251,7 @@ export default function Form({
             Comments
           </label>
           <textarea
+            value={game.comments ? game.comments : ""}
             id="comments"
             className="border-1 border-black rounded-md"
             onChange={(e) =>
@@ -261,6 +264,7 @@ export default function Form({
           <div className="flex gap-x-2">
             <div className="flex gap-x-1">
               <input
+                checked={game.rating === 1}
                 type="radio"
                 name="rating"
                 id="1"
@@ -270,6 +274,7 @@ export default function Form({
             </div>
             <div className="flex gap-x-1">
               <input
+                checked={game.rating === 2}
                 type="radio"
                 name="rating"
                 id="2"
@@ -279,6 +284,7 @@ export default function Form({
             </div>
             <div className="flex gap-x-1">
               <input
+                checked={game.rating === 3}
                 type="radio"
                 name="rating"
                 id="3"
@@ -288,6 +294,7 @@ export default function Form({
             </div>
             <div className="flex gap-x-1">
               <input
+                checked={game.rating === 4}
                 type="radio"
                 name="rating"
                 id="4"
@@ -297,6 +304,7 @@ export default function Form({
             </div>
             <div className="flex gap-x-1">
               <input
+                checked={game.rating === 5}
                 type="radio"
                 name="rating"
                 id="5"
@@ -317,6 +325,7 @@ export default function Form({
         </div>
         <div className="flex gap-x-2">
           <input
+            checked={game.favourite === true}
             type="checkbox"
             id="favourite"
             onChange={(e) =>
