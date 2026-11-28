@@ -16,7 +16,6 @@ export default function RectangleFilter({
   const selectedStyling = "bg-black text-white";
   const unselectedStyling = "bg-white text-black";
   const capitalisedFirstLetter = filterName.charAt(0).toUpperCase() + filterName.slice(1);
-  console.log(capitalisedFirstLetter)
 
   return (
     <>

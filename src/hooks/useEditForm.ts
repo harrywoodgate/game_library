@@ -71,6 +71,19 @@ export default function useEditForm() {
           favourite: action.value,
         };
       }
+      case "reset": {
+        return {
+          title: null,
+          status: null,
+          platform: null,
+          played_day: null,
+          played_month: null,
+          played_year: null,
+          comments: null,
+          rating: null,
+          favourite: false,
+        };
+      }
     }
   }
 

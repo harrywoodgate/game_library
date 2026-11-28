@@ -23,6 +23,7 @@ export default function Form({
         onSubmit={(e) => {
           addGame(e, game);
           setActive(false);
+          formDispatch({ field: "reset" });
         }}
       >
         <div className="flex justify-between">
@@ -146,7 +147,7 @@ export default function Form({
                 });
                 formDispatch({
                   field: "played_month",
-                  value: (new Date().getMonth() + 1),
+                  value: new Date().getMonth() + 1,
                 });
                 formDispatch({
                   field: "played_year",
@@ -166,7 +167,7 @@ export default function Form({
                 });
                 formDispatch({
                   field: "played_month",
-                  value: (new Date().getMonth() + 1),
+                  value: new Date().getMonth() + 1,
                 });
                 formDispatch({
                   field: "played_year",
@@ -302,6 +303,15 @@ export default function Form({
                 onChange={() => formDispatch({ field: "rating", value: 5 })}
               />
               <label htmlFor="5">5</label>
+            </div>
+            <div className="flex gap-x-1">
+              <input
+                type="radio"
+                name="rating"
+                id="none"
+                onChange={() => formDispatch({ field: "rating", value: null })}
+              />
+              <label htmlFor="none">No rating</label>
             </div>
           </div>
         </div>
